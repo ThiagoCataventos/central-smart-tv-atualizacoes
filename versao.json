@@ -1,0 +1,9 @@
+{
+  "versao": "1.0.4",
+  "casca": 1,
+  "novidades": [
+    "A tela inicial pode ter uma foto de fundo, instalada junto com a central."
+  ],
+  "pacote": "pacotes/1.0.4.json",
+  "sha256": "e3aad636b8a3d68e8d7f1b3989d7c80a8186bad3ec18f32895264a6b4294918a"
+}
