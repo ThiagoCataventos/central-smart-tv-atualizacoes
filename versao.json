@@ -1,9 +1,9 @@
 {
-  "versao": "1.0.4",
+  "versao": "1.0.5",
   "casca": 1,
   "novidades": [
-    "A tela inicial pode ter uma foto de fundo, instalada junto com a central."
+    "Novo atalho \"TV ao vivo\" para abrir a antena da TV direto pela central."
   ],
-  "pacote": "pacotes/1.0.4.json",
-  "sha256": "e3aad636b8a3d68e8d7f1b3989d7c80a8186bad3ec18f32895264a6b4294918a"
+  "pacote": "pacotes/1.0.5.json",
+  "sha256": "06e59cc45afc0949add4e1c160250eca838edc0d378991d0276b5999d4c6540c"
 }
